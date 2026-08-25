@@ -5,13 +5,13 @@ terraform {
            version = "4.1.0"
     }
   }
-  # backend "azurerm" {
-  #   resource_group_name = "RG_GRV"
-  #   storage_account_name = "grvstorage1512"
-  #   container_name = "tfstate"
-  #   key = "variable.tfstate"
+  backend "azurerm" {
+    resource_group_name = "RG_GRV"
+    storage_account_name = "grv15122026st01"
+    container_name = "tfstate"
+    key = "variable.tfstate"
     
-  # }
+  }
 }
 
 provider "azurerm" {
