@@ -3,6 +3,10 @@ resource_g = {
     name = "RG_GRV"
     Location = "centralIndia"
 }
+ RG2 = {
+    name = "RG_KBH"
+    Location = "centralIndia"
+}
 }
 
 store_g = {
