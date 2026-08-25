@@ -4,7 +4,7 @@ variable "vn_g" {}
 variable "sn_g" {}
 variable "pip" {}
 variable "nikku" {}
-variable "vir" {
+# variable "vir" {
   
 }
 
@@ -44,8 +44,8 @@ depends_on = [ module.sub_g, module.PUB ]
  nics =  var.nikku
 }
 
-module "vmm" {
-  depends_on = [ module.sub_g ]
-  source = "../Child_module/azurerm_vm"
-  vms = var.vir
-}
+# module "vmm" {
+#   depends_on = [ module.sub_g ]
+#   source = "../Child_module/azurerm_vm"
+#   vms = var.vir
+# }
